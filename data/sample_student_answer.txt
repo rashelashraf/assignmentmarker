@@ -1,0 +1,85 @@
+ICT301 — Assessment 2: Enterprise Network Proposal
+Student: Alex Johnson
+Date: March 2026
+
+1. NETWORK ARCHITECTURE DESIGN
+
+For the TechCorp enterprise network redesign, I propose a three-tier hierarchical architecture
+consisting of core, distribution, and access layers. The headquarters building will be connected
+to two branch offices via MPLS WAN links with SD-WAN overlay for failover.
+
+The network will use a spine-leaf topology in the data center with two Cisco Nexus 9300 switches
+as spine and four Nexus 9200 as leaf switches. VLANs will segment traffic into departments:
+VLAN 10 (Management - 10.1.10.0/24), VLAN 20 (Engineering - 10.1.20.0/24), VLAN 30
+(Finance - 10.1.30.0/24), VLAN 40 (Guest - 10.1.40.0/24), and VLAN 50 (Servers - 10.1.50.0/24).
+
+For redundancy, I've included dual ISP connections with BGP for automatic failover, HSRP on
+distribution layer switches, and etherchannel link aggregation between layers. The design
+supports up to 500 users initially with room to scale to 2000 by adding access layer switches.
+
+However, I should note that I haven't fully detailed the QoS policies or wireless controller
+integration in this proposal due to time constraints.
+
+2. SECURITY IMPLEMENTATION
+
+The security design follows a defense-in-depth approach:
+
+- Perimeter: Palo Alto PA-3200 next-gen firewall with IPS enabled at the internet edge
+- Internal: Cisco ISE for 802.1X network access control on all switch ports
+- Encryption: IPSec VPN for site-to-site connectivity, WPA3-Enterprise for wireless
+- Monitoring: Splunk SIEM for log aggregation and alerting
+
+Access control policies include role-based access per VLAN with ACLs restricting inter-VLAN
+traffic. The finance VLAN has additional restrictions allowing only HTTPS traffic to approved
+financial systems.
+
+I reference the NIST Cybersecurity Framework for the overall security posture, particularly
+the Identify and Protect functions. I did not have time to detail the Detect, Respond, and
+Recover functions thoroughly.
+
+Zero-trust was considered but not fully implemented in this design — it would require
+additional investment in micro-segmentation tools like Cisco Tetration.
+
+3. TECHNICAL DOCUMENTATION
+
+IP Addressing Scheme:
+- 10.1.0.0/16 for HQ
+- 10.2.0.0/16 for Branch Office 1
+- 10.3.0.0/16 for Branch Office 2
+- Management: 172.16.0.0/24
+
+Key Equipment:
+- 2x Cisco Nexus 9300 (Core/Spine)
+- 4x Cisco Nexus 9200 (Distribution/Leaf)
+- 12x Cisco Catalyst 9300 (Access Layer)
+- 1x Palo Alto PA-3200 Firewall
+- 2x Cisco WLC 9800 Wireless Controllers
+- 1x Cisco ISE (Virtual Appliance)
+
+A network topology diagram is included as Appendix A (created in draw.io). Configuration
+snippets for VLAN setup and OSPF routing are in Appendix B.
+
+4. COST ANALYSIS
+
+The estimated project cost is approximately $285,000:
+- Networking equipment: $180,000
+- Security appliances: $45,000
+- Licensing (3-year): $35,000
+- Installation & configuration: $25,000
+
+I compared Cisco vs Juniper vs Arista for core switching and selected Cisco based on
+existing staff expertise and support contract availability. The TCO over 5 years including
+maintenance contracts and one FTE network administrator is estimated at $520,000.
+
+I did not include detailed ROI calculations as I wasn't sure of the current infrastructure
+spending to use as a baseline comparison.
+
+5. PRESENTATION & REFERENCES
+
+References:
+1. Cisco Systems. (2024). Campus Network Design Guide.
+2. NIST. (2018). Framework for Improving Critical Infrastructure Cybersecurity.
+3. Oppenheimer, P. (2011). Top-Down Network Design. Cisco Press.
+4. Stallings, W. (2017). Network Security Essentials. Pearson.
+5. Palo Alto Networks. (2024). Best Practices for Network Security.
+6. IEEE 802.1X-2020 Standard for Port-Based Network Access Control.

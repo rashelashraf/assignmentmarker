@@ -1,0 +1,112 @@
+RUBRIC — ICT301 Network Infrastructure Design
+Assessment 2: Enterprise Network Proposal
+Total Marks: 20
+
+================================================================================
+
+CRITERION 1: Network Architecture Design (5 marks)
+--------------------------------------------------------------------------------
+HD (85-100%): Demonstrates an outstanding, innovative network architecture with 
+  comprehensive topology diagram, proper segmentation (VLANs, subnets), redundancy 
+  at all layers, and justification for every design decision. Addresses scalability 
+  and future growth with specific technical solutions.
+
+D (75-84%): Presents a very well-designed network architecture with clear topology, 
+  appropriate segmentation and redundancy. Most design decisions are justified. 
+  Addresses scalability considerations.
+
+C (65-74%): Provides a competent network design with adequate topology and 
+  segmentation. Some redundancy included. Design decisions are partially justified. 
+  Limited discussion of scalability.
+
+P (50-64%): Presents a basic network design that meets minimum requirements. 
+  Topology is present but may lack detail. Limited segmentation or redundancy. 
+  Minimal justification for choices.
+
+F (0-49%): Network design is incomplete, missing key components, or contains 
+  fundamental errors. No justification for design decisions. Fails to address 
+  basic network requirements.
+
+================================================================================
+
+CRITERION 2: Security Implementation (5 marks)
+--------------------------------------------------------------------------------
+HD (85-100%): Implements comprehensive, layered security including firewalls, 
+  IDS/IPS, NAC, encryption (at rest and in transit), zero-trust principles, and 
+  detailed access control policies. Addresses advanced threats with specific 
+  countermeasures and references industry frameworks (NIST, ISO 27001).
+
+D (75-84%): Strong security implementation with multiple layers including firewalls, 
+  IDS/IPS, and encryption. Access control policies are well-defined. References 
+  security frameworks. Addresses most common threats.
+
+C (65-74%): Adequate security measures including firewall configuration and basic 
+  access controls. Some encryption implemented. Addresses common threats but may 
+  lack depth in countermeasures.
+
+P (50-64%): Basic security measures present (firewall, simple access controls). 
+  Limited encryption or threat analysis. Minimal reference to security standards.
+
+F (0-49%): Security implementation is inadequate, missing critical components, 
+  or contains significant vulnerabilities. No reference to security frameworks.
+
+================================================================================
+
+CRITERION 3: Technical Documentation (4 marks)
+--------------------------------------------------------------------------------
+HD (85-100%): Exceptional documentation with detailed IP addressing scheme, 
+  complete configuration examples, clear diagrams (Visio/draw.io quality), 
+  comprehensive equipment list with specifications, and professional formatting. 
+  Documentation could be used as implementation guide.
+
+D (75-84%): Very good documentation with IP addressing, configuration examples, 
+  clear diagrams, and equipment specifications. Well-organized and professionally 
+  formatted.
+
+C (65-74%): Good documentation with IP addressing scheme and diagrams present. 
+  Some configuration examples. Equipment list included. Adequately organized.
+
+P (50-64%): Basic documentation with minimal IP addressing information. Simple 
+  diagrams present. Limited configuration detail. Basic equipment list.
+
+F (0-49%): Documentation is incomplete, disorganized, or missing critical 
+  technical details. Diagrams are absent or unclear.
+
+================================================================================
+
+CRITERION 4: Cost Analysis & Justification (3 marks)
+--------------------------------------------------------------------------------
+HD (85-100%): Comprehensive cost analysis with itemized budget, vendor comparisons, 
+  TCO calculations over 3-5 years, ROI analysis, and clear justification for 
+  each expenditure. Considers licensing, maintenance, and staffing costs.
+
+D (75-84%): Detailed cost analysis with itemized budget and vendor comparisons. 
+  TCO considerations included. Good justification for major expenditures.
+
+C (65-74%): Adequate cost analysis with budget breakdown. Some vendor comparison. 
+  Partial justification for expenditures.
+
+P (50-64%): Basic cost estimate provided. Limited itemization. Minimal 
+  justification for choices.
+
+F (0-49%): Cost analysis is missing, unrealistic, or lacks any justification.
+
+================================================================================
+
+CRITERION 5: Presentation & Academic Writing (3 marks)
+--------------------------------------------------------------------------------
+HD (85-100%): Exceptional academic writing with perfect grammar, clear structure, 
+  logical flow, appropriate technical terminology, comprehensive referencing 
+  (10+ quality sources, IEEE/APA format), and professional presentation.
+
+D (75-84%): Very good academic writing with clear structure and flow. Minor 
+  grammatical issues. Good referencing (8+ sources, consistent format).
+
+C (65-74%): Competent academic writing with adequate structure. Some grammatical 
+  errors. Adequate referencing (5+ sources).
+
+P (50-64%): Basic academic writing with some structural issues. Multiple 
+  grammatical errors. Minimal referencing (3+ sources).
+
+F (0-49%): Poor academic writing with significant errors. Inadequate or missing 
+  references. Lacks coherent structure.
